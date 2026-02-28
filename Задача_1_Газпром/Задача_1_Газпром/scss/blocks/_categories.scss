@@ -1,0 +1,51 @@
+.categories {
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+
+    @include vp-1023 {
+
+      display: grid;      
+      grid-template-columns: 1fr 1fr 1fr;
+      column-gap: 22px;
+      row-gap: 16px;
+   
+
+    }
+
+    @include vp-767 {
+      display: none;
+    }
+  }
+
+  &__item {
+
+    @include vp-1023 {
+      margin-right: 8px;
+    }
+  }
+
+  &__link {
+    outline: none;
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    color: inherit;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 24px;
+  }
+
+  &__link:hover {
+    color: $color-free-speech-blue;
+
+  }
+
+  &__link:focus-visible {
+    color: $color-free-speech-blue;
+  }
+}
